@@ -1,0 +1,1788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>榨干精牛_记录真实的牧场生活_原创高清视频社区</title>
+<meta name="description" content="榨干精牛官网，专注于牧场记录与真实生活方式影像的原创视频品牌平台，汇聚创作者与优质高清内容。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e86a2a'/%3E%3Ccircle cx='22' cy='24' r='7' fill='%23fff2e2'/%3E%3Ccircle cx='44' cy='24' r='7' fill='%23fff2e2'/%3E%3Cellipse cx='33' cy='40' rx='16' ry='12' fill='%23fff2e2'/%3E%3Ccircle cx='27' cy='38' r='2.4' fill='%23e86a2a'/%3E%3Ccircle cx='39' cy='38' r='2.4' fill='%23e86a2a'/%3E%3Cellipse cx='33' cy='46' rx='6' ry='4' fill='%23f2a07a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --amber:#e86a2a;
+  --amber-deep:#b8481a;
+  --amber-soft:#f6c69a;
+  --cream:#fffaf3;
+  --cream2:#fdf1e2;
+  --ink:#3a2a1f;
+  --ink-soft:#7a6252;
+  --line:#f0ddc9;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(184,72,26,.08);
+  --radius:18px;
+  --header-h:112px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+ul{list-style:none}
+[hidden]{display:none!important}
+
+/* ===== 吸顶容器 ===== */
+.sticky-wrap{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:var(--cream);
+}
+/* 公告条 */
+.announce{
+  background:linear-gradient(90deg,var(--amber-deep),var(--amber));
+  color:#fff7ee;
+  font-size:13.5px;
+  letter-spacing:.2px;
+}
+.announce .ann-inner{
+  max-width:1200px;
+  margin:0 auto;
+  padding:9px 20px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.announce .ann-tag{
+  background:rgba(255,255,255,.22);
+  padding:1px 9px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:700;
+  white-space:nowrap;
+}
+.announce .ann-text{flex:1;min-width:0}
+.announce .ann-text b{font-weight:700}
+.announce .ann-more{
+  color:#fff;
+  font-size:12.5px;
+  border-bottom:1px solid rgba(255,255,255,.6);
+  white-space:nowrap;
+}
+
+/* 页头 */
+.site-header{
+  border-bottom:1px solid var(--line);
+  background:rgba(255,250,243,.96);
+  backdrop-filter:blur(8px);
+}
+.header-inner{
+  max-width:1200px;
+  margin:0 auto;
+  padding:12px 20px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  flex-shrink:0;
+}
+.brand-mark{
+  width:44px;height:44px;
+  border-radius:13px;
+  background:linear-gradient(135deg,var(--amber),var(--amber-deep));
+  display:grid;place-items:center;
+  color:#fff;font-weight:800;font-size:19px;
+  box-shadow:0 6px 16px rgba(232,106,42,.3);
+}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:1px;line-height:1.2}
+.brand-sub{font-size:11px;color:var(--ink-soft);letter-spacing:2.5px}
+
+.nav{
+  display:flex;
+  gap:4px;
+  flex-wrap:wrap;
+  flex:1;
+  min-width:0;
+  justify-content:center;
+}
+.nav a{
+  font-size:14.5px;
+  padding:7px 13px;
+  border-radius:9px;
+  color:var(--ink-soft);
+  white-space:nowrap;
+  transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--cream2);color:var(--amber-deep)}
+
+.header-tools{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-shrink:0;
+}
+.search-box{
+  display:flex;
+  align-items:center;
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:24px;
+  padding:5px 6px 5px 14px;
+  gap:6px;
+  transition:.2s;
+}
+.search-box:focus-within{border-color:var(--amber);box-shadow:0 0 0 3px rgba(232,106,42,.12)}
+.search-box input{
+  border:none;outline:none;
+  font-size:13.5px;
+  width:132px;
+  background:transparent;
+  color:var(--ink);
+}
+.search-box input::placeholder{color:#bda894}
+.search-btn{
+  background:var(--amber);
+  color:#fff;
+  border-radius:18px;
+  padding:5px 13px;
+  font-size:13px;
+  font-weight:600;
+  transition:.2s;
+}
+.search-btn:hover{background:var(--amber-deep)}
+.nav-toggle{
+  display:none;
+  width:40px;height:40px;
+  border-radius:11px;
+  border:1px solid var(--line);
+  background:var(--white);
+  font-size:19px;
+  color:var(--ink);
+  line-height:1;
+}
+/* 搜索反馈 */
+.search-feedback{
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 20px;
+  font-size:13px;
+  color:var(--amber-deep);
+  max-height:0;
+  overflow:hidden;
+  transition:.25s;
+}
+.search-feedback.show{max-height:60px;padding-bottom:8px}
+
+/* ===== 通用 ===== */
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+section[id]{scroll-margin-top:calc(var(--header-h) + 12px)}
+.sec-head{margin-bottom:30px;max-width:760px}
+.eyebrow{
+  display:inline-block;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:3px;
+  color:var(--amber-deep);
+  background:var(--cream2);
+  padding:3px 12px;
+  border-radius:20px;
+  margin-bottom:12px;
+}
+h1{
+  font-size:clamp(28px,4.4vw,46px);
+  line-height:1.2;
+  letter-spacing:1px;
+  font-weight:900;
+}
+h2{
+  font-size:clamp(22px,2.8vw,30px);
+  line-height:1.3;
+  font-weight:800;
+  letter-spacing:.5px;
+}
+h3{font-size:17.5px;line-height:1.45;font-weight:700}
+.sec-sub{color:var(--ink-soft);font-size:15px;margin-top:10px}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:10px 22px;
+  border-radius:26px;
+  font-size:14.5px;
+  font-weight:700;
+  transition:.2s;
+  border:1px solid transparent;
+}
+.btn-primary{background:var(--amber);color:#fff;box-shadow:0 8px 20px rgba(232,106,42,.28)}
+.btn-primary:hover{background:var(--amber-deep);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--amber-soft);color:var(--amber-deep)}
+.btn-ghost:hover{background:var(--cream2)}
+.tag{
+  display:inline-block;
+  font-size:11.5px;
+  padding:2px 10px;
+  border-radius:20px;
+  background:var(--cream2);
+  color:var(--amber-deep);
+  font-weight:600;
+}
+
+/* ===== 首屏 ===== */
+.hero{
+  padding:52px 0 44px;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(246,198,154,.42),transparent 70%),
+    radial-gradient(600px 300px at 0% 100%,rgba(246,198,154,.28),transparent 70%);
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:5fr 5fr;
+  gap:44px;
+  align-items:center;
+}
+.hero-copy .eyebrow{margin-bottom:14px}
+.hero-lead{
+  font-size:16px;
+  color:var(--ink-soft);
+  margin:18px 0 22px;
+  max-width:33em;
+}
+.hero-intro{
+  font-size:14.5px;
+  color:#5c4a3d;
+  background:rgba(255,255,255,.7);
+  border-left:3px solid var(--amber);
+  padding:14px 18px;
+  border-radius:0 12px 12px 0;
+  margin-bottom:24px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.hero-stats{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  max-width:440px;
+}
+.stat{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:12px 14px;
+  box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:22px;color:var(--amber-deep);line-height:1.2;font-weight:900}
+.stat span{font-size:12px;color:var(--ink-soft)}
+.hero-visual{
+  position:relative;
+  border-radius:26px;
+  overflow:hidden;
+  box-shadow:0 24px 60px rgba(184,72,26,.18);
+  aspect-ratio:16/13;
+  background:#f5dfc6;
+}
+.hero-visual svg{width:100%;height:100%;display:block}
+.hero-badge{
+  position:absolute;
+  left:16px;bottom:16px;
+  background:rgba(58,42,31,.78);
+  color:#fff5e9;
+  padding:8px 15px;
+  border-radius:12px;
+  font-size:13px;
+  backdrop-filter:blur(4px);
+  line-height:1.5;
+}
+.hero-badge strong{color:var(--amber-soft);font-size:14px}
+
+/* ===== 焦点 / 视频流 ===== */
+.feature-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+  gap:30px;
+  align-items:start;
+}
+.feature-main{
+  background:var(--white);
+  border-radius:var(--radius);
+  border:1px solid var(--line);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  transition:.25s;
+}
+.feature-main:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(184,72,26,.14)}
+.feature-main figure{position:relative;aspect-ratio:16/9;background:#f3e2cd}
+.feature-main figure svg{width:100%;height:100%;display:block}
+.play-dot{
+  position:absolute;
+  inset:0;
+  margin:auto;
+  width:60px;height:60px;
+  border-radius:50%;
+  background:rgba(255,255,255,.9);
+  display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(0,0,0,.18);
+  color:var(--amber-deep);
+  font-size:20px;
+  padding-left:4px;
+}
+.feature-main .fbody{padding:22px 24px 24px}
+.feature-main .fbody h3{font-size:20px;margin:10px 0 8px}
+.feature-main .fbody p{font-size:14px;color:var(--ink-soft)}
+.meta-row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px 16px;
+  font-size:12.5px;
+  color:var(--ink-soft);
+  margin:14px 0 16px;
+}
+.meta-row .author-chip{display:flex;align-items:center;gap:7px;font-weight:600;color:var(--ink)}
+.avatar-mini{
+  width:26px;height:26px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  font-size:12px;
+  font-weight:800;
+  color:#fff;
+  flex-shrink:0;
+}
+.actions{display:flex;gap:9px;flex-wrap:wrap}
+.chip-btn{
+  border:1px solid var(--line);
+  background:var(--white);
+  color:var(--ink-soft);
+  border-radius:20px;
+  padding:6px 14px;
+  font-size:13px;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  transition:.2s;
+}
+.chip-btn:hover{border-color:var(--amber-soft);color:var(--amber-deep)}
+.chip-btn.active{background:var(--amber);border-color:var(--amber);color:#fff}
+.chip-btn.saved{background:#ffe9d8;border-color:var(--amber-soft);color:var(--amber-deep)}
+
+.feature-list{display:flex;flex-direction:column;gap:14px}
+.v-item{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:14px;
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:15px;
+  padding:16px 18px;
+  transition:.22s;
+  align-items:start;
+}
+.v-item:hover{border-color:var(--amber-soft);transform:translateX(3px)}
+.v-item .v-idx{
+  font-size:13px;
+  font-weight:900;
+  color:var(--amber-soft);
+  letter-spacing:1px;
+}
+.v-item h3{font-size:15.5px;margin:5px 0 6px}
+.v-item p{font-size:13px;color:var(--ink-soft);line-height:1.65}
+.v-item .v-tags{margin-top:9px;display:flex;gap:6px;flex-wrap:wrap}
+.v-item .v-stats{display:flex;gap:12px;font-size:12px;color:var(--ink-soft);margin-top:9px;flex-wrap:wrap}
+.v-mini-avatar{width:22px;height:22px;border-radius:50%;display:inline-grid;place-items:center;font-size:11px;font-weight:800;color:#fff;flex-shrink:0}
+
+/* ===== 关键词解析 ===== */
+.analysis{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.analysis-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 300px;
+  gap:40px;
+  align-items:start;
+}
+.prose p{font-size:15px;color:#4a382c;margin-bottom:16px}
+.prose h3{margin:26px 0 10px;padding-left:12px;border-left:4px solid var(--amber);color:var(--amber-deep)}
+.aside-card{
+  background:var(--cream2);
+  border-radius:var(--radius);
+  padding:22px;
+  border:1px solid var(--line);
+}
+.aside-card h3{font-size:15px;margin-bottom:14px}
+.aside-card ul li{
+  font-size:13.5px;
+  color:var(--ink-soft);
+  padding:9px 0;
+  border-bottom:1px dashed #e8d2ba;
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+}
+.aside-card ul li:last-child{border-bottom:none}
+.aside-card ul li b{color:var(--amber-deep);font-weight:700}
+
+/* ===== 专题 ===== */
+.topic-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:22px;
+}
+.topic-card{
+  background:var(--white);
+  border-radius:var(--radius);
+  border:1px solid var(--line);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+  transition:.24s;
+}
+.topic-card:hover{transform:translateY(-5px);box-shadow:0 20px 46px rgba(184,72,26,.14)}
+.topic-card figure{aspect-ratio:16/9;background:#f3e2cd;overflow:hidden}
+.topic-card figure svg{width:100%;height:100%;display:block;transition:.4s}
+.topic-card:hover figure svg{transform:scale(1.04)}
+.topic-card .tbody{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.topic-card h3{font-size:16.5px;margin-bottom:8px}
+.topic-card p{font-size:13.5px;color:var(--ink-soft);flex:1}
+.topic-card ul{margin:12px 0 14px;border-top:1px dashed #ecd9c4;padding-top:10px}
+.topic-card ul li{font-size:13px;color:#5c4a3d;padding:4px 0 4px 15px;position:relative}
+.topic-card ul li::before{
+  content:"";
+  position:absolute;
+  left:0;top:12px;
+  width:6px;height:6px;
+  border-radius:50%;
+  background:var(--amber-soft);
+}
+.status{font-size:11.5px;font-weight:700;color:var(--amber-deep);background:var(--cream2);padding:2px 10px;border-radius:20px;align-self:flex-start}
+
+/* ===== 作者 ===== */
+.authors{background:linear-gradient(180deg,var(--cream2),var(--cream))}
+.author-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.author-card{
+  background:var(--white);
+  border-radius:var(--radius);
+  border:1px solid var(--line);
+  padding:22px;
+  display:flex;
+  gap:15px;
+  transition:.24s;
+  box-shadow:var(--shadow);
+  align-items:flex-start;
+}
+.author-card:hover{transform:translateY(-4px);border-color:var(--amber-soft)}
+.avatar{
+  width:56px;height:56px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  font-size:20px;
+  font-weight:900;
+  color:#fff;
+  flex-shrink:0;
+}
+.author-info{min-width:0}
+.author-info h3{font-size:16px;margin-bottom:4px}
+.author-field{font-size:12px;color:var(--amber-deep);font-weight:700;letter-spacing:.5px}
+.author-nums{font-size:12px;color:var(--ink-soft);margin:7px 0 8px;display:flex;gap:12px}
+.author-info p{font-size:13px;color:var(--ink-soft);line-height:1.65}
+.author-card .mini-link{
+  display:inline-block;
+  margin-top:10px;
+  font-size:12.5px;
+  color:var(--amber-deep);
+  font-weight:700;
+  border-bottom:1px solid var(--amber-soft);
+}
+
+/* ===== 评价 ===== */
+.review-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+}
+.review{
+  background:var(--white);
+  border-radius:16px;
+  border:1px solid var(--line);
+  padding:20px 22px;
+  transition:.22s;
+}
+.review:hover{border-color:var(--amber-soft)}
+.review .r-head{display:flex;align-items:center;gap:11px;margin-bottom:10px}
+.review .r-head b{font-size:14px}
+.review .r-head span{font-size:11.5px;color:#bda894;margin-left:auto}
+.stars{color:#e8a53a;font-size:13px;letter-spacing:1px}
+.review p{font-size:13.5px;color:#4a382c}
+.review.review-quote{
+  background:linear-gradient(135deg,#fff6ec,#ffe9d8);
+  border:none;
+}
+.review.review-quote p{font-size:15px;font-weight:600;color:var(--amber-deep)}
+
+/* ===== 榜单 ===== */
+.rank-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:22px;
+}
+.rank-panel{
+  background:var(--white);
+  border-radius:var(--radius);
+  border:1px solid var(--line);
+  padding:22px;
+  box-shadow:var(--shadow);
+}
+.rank-panel h3{
+  font-size:16px;
+  margin-bottom:16px;
+  padding-bottom:12px;
+  border-bottom:2px solid var(--cream2);
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.rank-panel h3 span{
+  font-size:11px;
+  background:var(--amber);
+  color:#fff;
+  padding:1px 8px;
+  border-radius:20px;
+  font-weight:700;
+}
+.rank-panel ol{list-style:none;counter-reset:rk}
+.rank-panel ol li{
+  counter-increment:rk;
+  display:flex;
+  gap:12px;
+  align-items:baseline;
+  padding:9px 0;
+  border-bottom:1px dashed #f2e2d1;
+  font-size:13.5px;
+}
+.rank-panel ol li:last-child{border-bottom:none}
+.rank-panel ol li::before{
+  content:counter(rk);
+  font-weight:900;
+  color:var(--amber-soft);
+  font-size:14px;
+  width:18px;
+  flex-shrink:0;
+}
+.rank-panel ol li .r-title{flex:1;min-width:0;color:#4a382c}
+.rank-panel ol li .r-num{color:var(--ink-soft);font-size:12px;white-space:nowrap}
+
+/* ===== FAQ & 动态 ===== */
+.two-col{
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+  gap:36px;
+  align-items:start;
+}
+details.faq{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:13px;
+  padding:0 18px;
+  margin-bottom:11px;
+  transition:.2s;
+}
+details.faq[open]{border-color:var(--amber-soft);background:#fffaf4}
+details.faq summary{
+  list-style:none;
+  cursor:pointer;
+  padding:15px 0;
+  font-size:14.5px;
+  font-weight:700;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:14px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";
+  font-size:19px;
+  color:var(--amber);
+  font-weight:400;
+  line-height:1;
+  transition:.2s;
+}
+details.faq[open] summary::after{content:"−"}
+details.faq p{font-size:13.5px;color:var(--ink-soft);padding-bottom:16px}
+.news-list li{
+  display:grid;
+  grid-template-columns:86px minmax(0,1fr);
+  gap:14px;
+  padding:14px 0;
+  border-bottom:1px dashed #ecd9c4;
+  font-size:14px;
+}
+.news-list li:last-child{border-bottom:none}
+.news-list time{font-size:12.5px;color:var(--amber-deep);font-weight:700}
+.news-list p{font-size:13px;color:var(--ink-soft);margin-top:3px}
+
+/* ===== 合作 & 投稿 ===== */
+.partner-wall{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:14px;
+}
+.partner{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:18px 16px;
+  text-align:center;
+  transition:.22s;
+}
+.partner:hover{border-color:var(--amber-soft);transform:translateY(-3px)}
+.partner b{display:block;font-size:14.5px;color:var(--ink)}
+.partner span{font-size:11.5px;color:var(--ink-soft)}
+
+.cta-band{
+  background:linear-gradient(120deg,var(--amber-deep),var(--amber));
+  border-radius:26px;
+  padding:40px;
+  color:#fff6ec;
+  display:grid;
+  grid-template-columns:minmax(0,1.4fr) auto;
+  gap:28px;
+  align-items:center;
+  box-shadow:0 24px 54px rgba(184,72,26,.22);
+}
+.cta-band h2{color:#fff;font-size:25px;margin-bottom:8px}
+.cta-band p{font-size:14px;opacity:.92;max-width:40em}
+.cta-band .btn-primary{background:#fff;color:var(--amber-deep);box-shadow:none}
+.cta-band .btn-primary:hover{background:var(--cream2)}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14)}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ===== 页脚 ===== */
+footer{
+  background:#3a2a1f;
+  color:#e5d3c3;
+  padding:52px 0 26px;
+  margin-top:20px;
+}
+.foot-grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));
+  gap:34px;
+  padding-bottom:34px;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.foot-brand .brand-mark{background:var(--amber);box-shadow:none}
+.foot-brand b{font-size:18px;color:#fff;letter-spacing:1px}
+.foot-col p,.foot-col li{font-size:13px;color:#bca594;line-height:2}
+.foot-col h4{color:#fff;font-size:14px;margin-bottom:12px;letter-spacing:1px}
+.foot-col a:hover{color:var(--amber-soft)}
+.foot-bottom{
+  padding-top:22px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px 22px;
+  justify-content:space-between;
+  font-size:12.5px;
+  color:#a08a79;
+}
+.foot-bottom a{color:#cdb6a4}
+.foot-bottom a:hover{color:var(--amber-soft)}
+
+/* ===== 回到顶部 ===== */
+.to-top{
+  position:fixed;
+  right:22px;
+  bottom:26px;
+  width:46px;height:46px;
+  border-radius:50%;
+  background:var(--amber);
+  color:#fff;
+  font-size:19px;
+  display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(232,106,42,.4);
+  opacity:0;
+  pointer-events:none;
+  transform:translateY(12px);
+  transition:.28s;
+  z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* ===== Toast & Modal ===== */
+.toast{
+  position:fixed;
+  left:50%;
+  bottom:36px;
+  transform:translate(-50%,20px);
+  background:#3a2a1f;
+  color:#fff5e9;
+  padding:11px 22px;
+  border-radius:26px;
+  font-size:13.5px;
+  box-shadow:0 12px 30px rgba(0,0,0,.24);
+  opacity:0;
+  pointer-events:none;
+  transition:.28s;
+  z-index:200;
+  max-width:86vw;
+  text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal-mask{
+  position:fixed;
+  inset:0;
+  background:rgba(40,28,20,.55);
+  display:grid;
+  place-items:center;
+  padding:20px;
+  z-index:300;
+  opacity:0;
+  pointer-events:none;
+  transition:.24s;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:var(--cream);
+  border-radius:22px;
+  padding:28px;
+  max-width:460px;
+  width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);
+  transform:translateY(14px);
+  transition:.24s;
+  max-height:86vh;
+  overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{font-size:19px;margin-bottom:6px}
+.modal .m-sub{font-size:13px;color:var(--ink-soft);margin-bottom:18px}
+.modal label{display:block;font-size:13px;font-weight:700;margin:13px 0 6px}
+.modal input,.modal textarea{
+  width:100%;
+  border:1px solid var(--line);
+  border-radius:11px;
+  padding:10px 13px;
+  font-size:14px;
+  font-family:inherit;
+  outline:none;
+  background:var(--white);
+  color:var(--ink);
+  resize:vertical;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(232,106,42,.12)}
+.modal-actions{display:flex;gap:10px;margin-top:20px;justify-content:flex-end}
+.modal .share-row{display:flex;gap:10px;flex-wrap:wrap}
+.share-btn{
+  flex:1;
+  min-width:96px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:12px;
+  font-size:13.5px;
+  font-weight:700;
+  color:var(--ink);
+  background:var(--white);
+  transition:.2s;
+  text-align:center;
+}
+.share-btn:hover{border-color:var(--amber);color:var(--amber-deep);background:var(--cream2)}
+
+/* ===== 响应式 ===== */
+@media(max-width:960px){
+  :root{--header-h:150px}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-visual{aspect-ratio:16/10}
+  .feature-grid{grid-template-columns:1fr}
+  .analysis-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rank-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr;padding:30px}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  :root{--header-h:118px}
+  section{padding:42px 0}
+  .header-inner{padding:11px 16px;gap:12px}
+  .nav{
+    order:4;
+    flex-basis:100%;
+    display:none;
+    flex-direction:column;
+    justify-content:flex-start;
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:8px;
+    gap:2px;
+    margin-top:4px;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:11px 14px;border-radius:9px}
+  .nav-toggle{display:block;margin-left:auto}
+  .header-tools{order:3;margin-left:auto}
+  .search-box input{width:96px}
+  .hero-stats{grid-template-columns:1fr 1fr;max-width:none}
+  .topic-grid{grid-template-columns:1fr}
+  .review-grid{grid-template-columns:1fr}
+  .author-grid{grid-template-columns:1fr}
+  .news-list li{grid-template-columns:1fr;gap:4px}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-actions{width:100%}
+  .cta-actions .btn{flex:1;justify-content:center}
+  .to-top{right:16px;bottom:18px;width:42px;height:42px}
+}
+@media(max-width:420px){
+  .header-tools .search-box{padding-left:10px}
+  .search-box input{width:78px}
+  .hero-stats{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 -->
+<div class="sticky-wrap">
+  <div class="announce">
+    <div class="ann-inner">
+      <span class="ann-tag">最新发布</span>
+      <span class="ann-text"><b>《榨干精牛》牧场纪录片第二季</b> 12 月 1 日上线第 6 集「冬牧场的一天」，同步开放投稿通道与年度创作者报名。</span>
+      <a class="ann-more" href="#news">查看更新日志 →</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="榨干精牛官方网站首页">
+        <span class="brand-mark" aria-hidden="true">榨</span>
+        <span>
+          <span class="brand-name">榨干精牛</span><br>
+          <span class="brand-sub">ZHAGANJINGNIU</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+
+      <nav class="nav" id="mainNav" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#videos">精品视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#analysis">品牌解析</a>
+        <a href="#reviews">用户评价</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+
+      <div class="header-tools">
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+          <input type="search" id="searchInput" placeholder="搜索视频 / 创作者" aria-label="站内搜索">
+          <button class="search-btn" type="submit">搜索</button>
+        </form>
+      </div>
+    </div>
+    <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">官方网站 · 原创视频品牌</span>
+        <h1 id="heroTitle">榨干精牛</h1>
+        <p class="hero-lead">一个记录牧场、土地与真实劳动的高清原创视频平台，我们相信每一份日常都值得被完整地看见。</p>
+        <p class="hero-intro">作为深耕农业与生活方式垂直领域的原创视频企业，榨干精牛官网致力于为创作者与企业搭建高品质内容生态。我们坚持正版、高清、真实的内容标准，以专业团队持续运营社区，让牧场故事、在地文化与人物访谈被更多人记住。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">观看精品内容</a>
+          <a class="btn btn-ghost" href="#topics">浏览专题企划</a>
+          <button class="btn btn-ghost" type="button" data-open-submit>我要投稿</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b data-count="1286">0</b><span>原创视频作品</span></div>
+          <div class="stat"><b data-count="96">0</b><span>签约创作者</span></div>
+          <div class="stat"><b data-count="52">0</b><span>万社区用户</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <svg viewBox="0 0 640 520" role="img" aria-label="清晨牧场中一头奶牛的侧影与远处山脊、谷仓的大型主视觉插画">
+          <defs>
+            <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fde3c4"/>
+              <stop offset="0.55" stop-color="#f7c99b"/>
+              <stop offset="1" stop-color="#eaa872"/>
+            </linearGradient>
+            <linearGradient id="hillG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#c98a54"/>
+              <stop offset="1" stop-color="#a86a3c"/>
+            </linearGradient>
+            <linearGradient id="grassG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#c6a06a"/>
+              <stop offset="1" stop-color="#9d7a45"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="520" fill="url(#skyG)"/>
+          <circle cx="500" cy="116" r="52" fill="#fff2d8" opacity="0.92"/>
+          <path d="M0 300 L120 218 L230 288 L340 214 L470 292 L580 230 L640 272 L640 340 L0 340 Z" fill="url(#hillG)" opacity="0.85"/>
+          <path d="M0 340 L140 286 L260 330 L400 282 L520 326 L640 300 L640 400 L0 400 Z" fill="#b8794a" opacity="0.6"/>
+          <rect x="0" y="380" width="640" height="140" fill="url(#grassG)"/>
+          <g opacity="0.9">
+            <rect x="470" y="286" width="112" height="86" rx="4" fill="#8c5b39"/>
+            <path d="M462 288 L526 248 L590 288 Z" fill="#70452a"/>
+            <rect x="512" y="322" width="28" height="50" fill="#5c3a24"/>
+            <rect x="480" y="306" width="18" height="16" fill="#f3d9b4" opacity="0.7"/>
+          </g>
+          <g>
+            <ellipse cx="250" cy="420" rx="118" ry="60" fill="#f7efe2"/>
+            <ellipse cx="250" cy="410" rx="96" ry="46" fill="#fffaf1"/>
+            <circle cx="170" cy="392" r="6" fill="#8c5b39"/>
+            <circle cx="216" cy="386" r="9" fill="#8c5b39"/>
+            <circle cx="268" cy="398" r="7" fill="#8c5b39"/>
+            <circle cx="316" cy="390" r="10" fill="#8c5b39"/>
+            <path d="M138 404 q-34 -6 -40 -34 q26 6 44 24 Z" fill="#8c5b39"/>
+            <circle cx="352" cy="396" r="34" fill="#f7efe2"/>
+            <ellipse cx="358" cy="404" rx="22" ry="17" fill="#f2c9a4"/>
+            <circle cx="346" cy="390" r="4" fill="#3a2a1f"/>
+            <circle cx="370" cy="390" r="4" fill="#3a2a1f"/>
+            <path d="M322 372 q6 -22 24 -22 q-8 12 -8 24 Z" fill="#8c5b39"/>
+            <path d="M386 372 q-6 -22 -24 -22 q8 12 8 24 Z" fill="#8c5b39"/>
+            <rect x="176" y="466" width="14" height="40" rx="6" fill="#805130"/>
+            <rect x="224" y="470" width="14" height="38" rx="6" fill="#805130"/>
+            <rect x="288" y="468" width="14" height="40" rx="6" fill="#805130"/>
+            <rect x="334" y="472" width="14" height="36" rx="6" fill="#805130"/>
+          </g>
+          <g opacity="0.5" stroke="#8c5b39" stroke-width="2">
+            <path d="M60 470 q18 -14 36 0"/>
+            <path d="M96 486 q16 -12 32 0"/>
+            <path d="M540 468 q18 -14 36 0"/>
+            <path d="M566 488 q16 -12 32 0"/>
+          </g>
+          <rect x="0" y="0" width="640" height="520" fill="url(#skyG)" opacity="0.05"/>
+        </svg>
+        <div class="hero-badge">
+          <strong>《榨干精牛》第二季</strong><br>
+          每周二更新 · 4K 高清
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 主内容入口：焦点 + 视频流 -->
+  <section id="videos" aria-labelledby="videosTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">精品内容</span>
+        <h2 id="videosTitle">榨干精牛精选视频：从牧场清晨到城市餐桌</h2>
+        <p class="sec-sub">每个条目都有明确的作者、数据与标签，你可以收藏、点赞、复制分享，也可以在评论区留下自己的观察。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-main">
+          <figure>
+            <svg viewBox="0 0 640 360" role="img" aria-label="天光下牧场挤奶厅内部的金属管道与奶牛列队画面插画">
+              <rect width="640" height="360" fill="#f1e0cb"/>
+              <rect x="0" y="0" width="640" height="150" fill="#d9c1a5"/>
+              <rect x="0" y="150" width="640" height="210" fill="#c7a583"/>
+              <rect x="40" y="42" width="120" height="86" rx="6" fill="#f6ead8" opacity="0.8"/>
+              <rect x="220" y="42" width="120" height="86" rx="6" fill="#f6ead8" opacity="0.8"/>
+              <rect x="400" y="42" width="120" height="86" rx="6" fill="#f6ead8" opacity="0.8"/>
+              <g>
+                <rect x="70" y="196" width="86" height="96" rx="12" fill="#faf3e8"/>
+                <circle cx="82" cy="238" r="7" fill="#b88a5e"/>
+                <circle cx="106" cy="230" r="9" fill="#b88a5e"/>
+                <circle cx="130" cy="240" r="8" fill="#b88a5e"/>
+                <circle cx="96" cy="272" r="5" fill="#b88a5e"/>
+                <circle cx="122" cy="278" r="6" fill="#b88a5e"/>
+              </g>
+              <g>
+                <rect x="252" y="204" width="86" height="96" rx="12" fill="#f6ece0"/>
+                <circle cx="264" cy="246" r="7" fill="#a9774c"/>
+                <circle cx="288" cy="238" r="9" fill="#a9774c"/>
+                <circle cx="312" cy="248" r="8" fill="#a9774c"/>
+                <circle cx="278" cy="280" r="5" fill="#a9774c"/>
+              </g>
+              <rect x="420" y="196" width="150" height="18" rx="9" fill="#8f6440"/>
+              <rect x="440" y="214" width="24" height="86" rx="6" fill="#8f6440"/>
+              <rect x="510" y="214" width="24" height="86" rx="6" fill="#8f6440"/>
+              <rect x="430" y="150" width="6" height="60" fill="#7a5233"/>
+              <center><circle cx="433" cy="140" r="12" fill="#f4c98d"/></center>
+              <path d="M0 330 L640 330 L640 360 L0 360 Z" fill="#9a7048"/>
+            </svg>
+            <span class="play-dot" aria-hidden="true">▶</span>
+          </figure>
+          <div class="fbody">
+            <span class="tag">牧场纪录</span>
+            <h3>凌晨四点半的挤奶厅：一天从温度计开始</h3>
+            <p>跟随记录者走进冬牧场的挤奶厅，从设备消毒、体温记录到第一桶鲜奶的检测，用 18 分钟完整呈现"榨干精牛"日常里最容易被忽略的工序。</p>
+            <div class="meta-row">
+              <span class="author-chip"><span class="avatar-mini" style="background:#b8481a">牧</span>牧场笔记老陈</span>
+              <span>播放 42.6 万</span>
+              <span>点赞 1.8 万</span>
+              <span>收藏 9,204</span>
+            </div>
+            <div class="actions">
+              <button class="chip-btn" type="button" data-like>♡ 点赞 <b>18234</b></button>
+              <button class="chip-btn" type="button" data-save>☆ 收藏</button>
+              <button class="chip-btn" type="button" data-copy>复制链接</button>
+              <button class="chip-btn" type="button" data-share>分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="feature-list">
+          <article class="v-item">
+            <div>
+              <span class="v-idx">01</span>
+              <h3>一头奶牛的四季食谱：从青贮到精饲料</h3>
+              <p>用一整个生长季的镜头，记录饲料配方如何随季节变化，以及它对产奶量与牛只状态的直接影响。</p>
+              <div class="v-tags"><span class="tag">知识科普</span><span class="tag">牧养日常</span></div>
+              <div class="v-stats"><span><span class="v-mini-avatar" style="background:#8f6440">饲</span> 饲料研究员小满</span><span>播放 18.4 万</span><span>点赞 6,512</span></div>
+              <div class="actions" style="margin-top:10px">
+                <button class="chip-btn" type="button" data-like>♡ 点赞 <b>6512</b></button>
+                <button class="chip-btn" type="button" data-save>☆ 收藏</button>
+                <button class="chip-btn" type="button" data-copy>复制链接</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="v-item">
+            <div>
+              <span class="v-idx">02</span>
+              <h3>冬牧场巡栏记：零下十八度的夜班</h3>
+              <p>夜间巡栏是最考验耐心的环节，记录者用头灯与手持机拍下了雪地里一串真实的脚印。</p>
+              <div class="v-tags"><span class="tag">治愈影像</span><span class="tag">户外活动</span></div>
+              <div class="v-stats"><span><span class="v-mini-avatar" style="background:#a9774c">夜</span> 夜巡人阿木</span><span>播放 26.1 万</span><span>点赞 9,830</span></div>
+              <div class="actions" style="margin-top:10px">
+                <button class="chip-btn" type="button" data-like>♡ 点赞 <b>9830</b></button>
+                <button class="chip-btn" type="button" data-save>☆ 收藏</button>
+                <button class="chip-btn" type="button" data-copy>复制链接</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="v-item">
+            <div>
+              <span class="v-idx">03</span>
+              <h3>牧场里的年轻人：把数据表带进牛棚</h3>
+              <p>三位返乡青年用传感器和表格管理牛群，他们谈论收入、偏见，也谈论留下来这件事。</p>
+              <div class="v-tags"><span class="tag">人物访谈</span><span class="tag">行业观察</span></div>
+              <div class="v-stats"><span><span class="v-mini-avatar" style="background:#6c4b2f">访</span> 访谈手记Lynn</span><span>播放 12.7 万</span><span>点赞 4,309</span></div>
+              <div class="actions" style="margin-top:10px">
+                <button class="chip-btn" type="button" data-like>♡ 点赞 <b>4309</b></button>
+                <button class="chip-btn" type="button" data-save>☆ 收藏</button>
+                <button class="chip-btn" type="button" data-copy>复制链接</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="v-item">
+            <div>
+              <span class="v-idx">04</span>
+              <h3>从牛棚到餐桌：一杯鲜奶的六小时</h3>
+              <p>冷链、检测、灌装，记录者跟着运输车跑完了全程，也记录下质检员一句朴素的坚持。</p>
+              <div class="v-tags"><span class="tag">深度测评</span><span class="tag">品牌故事</span></div>
+              <div class="v-stats"><span><span class="v-mini-avatar" style="background:#b8481a">链</span> 冷链观察员大佟</span><span>播放 21.5 万</span><span>点赞 7,741</span></div>
+              <div class="actions" style="margin-top:10px">
+                <button class="chip-btn" type="button" data-like>♡ 点赞 <b>7741</b></button>
+                <button class="chip-btn" type="button" data-save>☆ 收藏</button>
+                <button class="chip-btn" type="button" data-copy>复制链接</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section id="topics" class="analysis" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">专题企划</span>
+        <h2 id="topicsTitle">榨干精牛原创专题：三条内容线索同步更新</h2>
+        <p class="sec-sub">专题由企业内容团队与社区创作者共同策划，每个专题下持续更新系列视频与图文手记。</p>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic-card">
+          <figure>
+            <svg viewBox="0 0 480 270" role="img" aria-label="雪覆盖的牧场围栏与远处头灯夜巡者剪影专题插画">
+              <rect width="480" height="270" fill="#e7eef2"/>
+              <path d="M0 190 L110 142 L210 186 L320 132 L420 178 L480 152 L480 270 L0 270 Z" fill="#cfdde4"/>
+              <rect x="0" y="196" width="480" height="74" fill="#f3f7f9"/>
+              <g stroke="#8ea7b5" stroke-width="4" stroke-linecap="round">
+                <path d="M40 214 L40 258"/><path d="M108 210 L108 258"/>
+                <path d="M176 206 L176 258"/><path d="M244 210 L244 258"/>
+              </g>
+              <g stroke="#8ea7b5" stroke-width="3" stroke-linecap="round">
+                <path d="M40 226 L244 222"/><path d="M40 244 L244 240"/>
+              </g>
+              <circle cx="368" cy="150" r="10" fill="#f4c98d"/>
+              <path d="M368 160 q-10 22 -2 40 q8 -18 2 -40 Z" fill="#5c7180"/>
+              <circle cx="368" cy="146" r="24" fill="#f4c98d" opacity="0.24"/>
+            </svg>
+          </figure>
+          <div class="tbody">
+            <span class="status">更新至第 6 集</span>
+            <h3>冬牧场的一天</h3>
+            <p>从清晨到深夜，用完整的时间线记录牧场在寒冬中的运转方式与人的状态。</p>
+            <ul>
+              <li>第 4 集：破冰取水与牛舍保温</li>
+              <li>第 5 集：夜班巡栏的无言雪路</li>
+              <li>第 6 集：冬牧场的冬日餐桌</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <figure>
+            <svg viewBox="0 0 480 270" role="img" aria-label="敞开的笔记本与奶杯静物插画，表现牧场手记专题">
+              <rect width="480" height="270" fill="#f8e9d5"/>
+              <rect x="52" y="64" width="200" height="150" rx="8" fill="#fffaf1"/>
+              <rect x="52" y="64" width="200" height="150" rx="8" fill="none" stroke="#e2c9aa" stroke-width="3"/>
+              <g stroke="#c9a67c" stroke-width="3" stroke-linecap="round">
+                <path d="M76 100 L228 100"/><path d="M76 124 L216 124"/>
+                <path d="M76 148 L228 148"/><path d="M76 172 L196 172"/>
+              </g>
+              <circle cx="330" cy="150" r="46" fill="#fffaf1" stroke="#e2c9aa" stroke-width="3"/>
+              <path d="M330 104 q46 6 44 46 q-2 40 -44 46" fill="none" stroke="#e2c9aa" stroke-width="3"/>
+              <ellipse cx="330" cy="150" rx="38" ry="16" fill="#f2d9ba"/>
+              <path d="M290 150 q-12 6 -4 18 q8 8 16 0" fill="none" stroke="#e2c9aa" stroke-width="3"/>
+            </svg>
+          </figure>
+          <div class="tbody">
+            <span class="status">持续更新中</span>
+            <h3>牧场手记</h3>
+            <p>图文与短视频混合的长期专栏，记录创作者在牧场里写下的真实笔记。</p>
+            <ul>
+              <li>手记 12：第一次独立完成配料</li>
+              <li>手记 13：关于"慢"的一次争议</li>
+              <li>手记 14：雪后修补围栏的下午</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <figure>
+            <svg viewBox="0 0 480 270" role="img" aria-label="城市餐桌与一杯鲜奶的俯视插画，表现从牧场到城市专题">
+              <rect width="480" height="270" fill="#f2e3d2"/>
+              <circle cx="240" cy="145" r="104" fill="#e3cbb0"/>
+              <rect x="150" y="112" width="66" height="78" rx="7" fill="#fffaf1"/>
+              <rect x="146" y="104" width="74" height="14" rx="7" fill="#c9a67c"/>
+              <path d="M164 150 q18 -12 38 0 q-18 12 -38 0 Z" fill="#e8bd8e"/>
+              <circle cx="300" cy="150" r="40" fill="#fffaf1"/>
+              <ellipse cx="300" cy="138" rx="34" ry="12" fill="#f5ddc1"/>
+              <ellipse cx="300" cy="150" rx="34" ry="12" fill="#fffaf1" opacity="0.6"/>
+              <rect x="352" y="120" width="52" height="64" rx="6" fill="#c9a67c"/>
+              <rect x="360" y="130" width="36" height="8" rx="4" fill="#fffaf1" opacity="0.7"/>
+            </svg>
+          </figure>
+          <div class="tbody">
+            <span class="status">已完结 · 共 8 集</span>
+            <h3>从牧场到城市</h3>
+            <p>沿着冷链与公路，追问一杯鲜奶从牧场抵达城市餐桌之间经历了什么。</p>
+            <ul>
+              <li>第 3 集：质检室里的两小时</li>
+              <li>第 6 集：凌晨的冷链司机</li>
+              <li>第 8 集：一家早餐店的九年</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵 -->
+  <section id="authors" class="authors" aria-labelledby="authorsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">创作者名录</span>
+        <h2 id="authorsTitle">榨干精牛社区创作者：把真实拍成高清影像</h2>
+        <p class="sec-sub">他们来自牧场、实验室、城市后厨与剪辑室，是平台内容生态最重要的部分。</p>
+      </div>
+
+      <div class="author-grid">
+        <article class="author-card">
+          <span class="avatar" style="background:#b8481a" aria-hidden="true">陈</span>
+          <div class="author-info">
+            <h3>牧场笔记老陈</h3>
+            <span class="author-field">牧场记录 · 长镜影像</span>
+            <div class="author-nums"><span>作品 142</span><span>粉丝 18.6 万</span></div>
+            <p>在北方牧场生活第十一年，习惯用长镜头等待一个动作自然发生。作品以牧场四季与夜班记录为主，强调不加修饰的现场感，是平台最早一批签约创作者之一。</p>
+            <button class="mini-link" type="button" data-author="牧场笔记老陈|牧场记录 · 长镜影像|142|18.6 万|在北方牧场生活第十一年，习惯用长镜头等待一个动作自然发生。作品以牧场四季与夜班记录为主，强调不加修饰的现场感。">查看创作者档案</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar" style="background:#8f6440" aria-hidden="true">满</span>
+          <div class="author-info">
+            <h3>饲料研究员小满</h3>
+            <span class="author-field">知识科普 · 数据可视化</span>
+            <div class="author-nums"><span>作品 87</span><span>粉丝 9.2 万</span></div>
+            <p>动物营养方向研究生，把实验室里的配方与数据讲成人人能懂的视频。擅长用图表与对照实验讲清一个具体问题，被社区称为"最会画图的牧场科普作者"。</p>
+            <button class="mini-link" type="button" data-author="饲料研究员小满|知识科普 · 数据可视化|87|9.2 万|动物营养方向研究生，把实验室里的配方与数据讲成人人能懂的视频。擅长用图表与对照实验讲清一个具体问题。">查看创作者档案</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar" style="background:#6c4b2f" aria-hidden="true">木</span>
+          <div class="author-info">
+            <h3>夜巡人阿木</h3>
+            <span class="author-field">治愈影像 · 环境声</span>
+            <div class="author-nums"><span>作品 63</span><span>粉丝 12.4 万</span></div>
+            <p>偏爱夜景与雪地，用头灯和手持稳定器拍下巡栏路上的细节。作品几乎没有解说，只有风声、脚步与呼吸，被观众当作睡前影像反复观看。</p>
+            <button class="mini-link" type="button" data-author="夜巡人阿木|治愈影像 · 环境声|63|12.4 万|偏爱夜景与雪地，用头灯和手持稳定器拍下巡栏路上的细节。作品几乎没有解说，只有风声、脚步与呼吸。">查看创作者档案</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar" style="background:#a9774c" aria-hidden="true">L</span>
+          <div class="author-info">
+            <h3>访谈手记Lynn</h3>
+            <span class="author-field">人物访谈 · 商业观察</span>
+            <div class="author-nums"><span>作品 56</span><span>粉丝 7.8 万</span></div>
+            <p>前杂志编辑，转做人物访谈。她的提问克制而具体，擅长把返乡青年、冷链司机、质检员的日常讲成一个有起承转合的故事，访谈节奏被同行当作范例。</p>
+            <button class="mini-link" type="button" data-author="访谈手记Lynn|人物访谈 · 商业观察|56|7.8 万|前杂志编辑，转做人物访谈。提问克制而具体，擅长把返乡青年、冷链司机、质检员的日常讲成有起承转合的故事。">查看创作者档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 榜单 + 评价 -->
+  <section id="reviews" aria-labelledby="reviewsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">口碑与排行</span>
+        <h2 id="reviewsTitle">榨干精牛数据榜单与用户评价</h2>
+        <p class="sec-sub">榜单依据近 30 天播放、完播与收藏综合计算；评价来自真实社区用户，保留原始语气。</p>
+      </div>
+
+      <div class="rank-grid" style="margin-bottom:40px">
+        <div class="rank-panel">
+          <h3>热度榜 <span>周更</span></h3>
+          <ol>
+            <li><span class="r-title">凌晨四点半的挤奶厅</span><span class="r-num">42.6万</span></li>
+            <li><span class="r-title">零下十八度的夜班</span><span class="r-num">26.1万</span></li>
+            <li><span class="r-title">一杯鲜奶的六小时</span><span class="r-num">21.5万</span></li>
+            <li><span class="r-title">一头奶牛的四季食谱</span><span class="r-num">18.4万</span></li>
+          </ol>
+        </div>
+        <div class="rank-panel">
+          <h3>口碑榜 <span>月更</span></h3>
+          <ol>
+            <li><span class="r-title">雪后修补围栏的下午</span><span class="r-num">9.6分</span></li>
+            <li><span class="r-title">第一次独立完成配料</span><span class="r-num">9.5分</span></li>
+            <li><span class="r-title">质检室里的两小时</span><span class="r-num">9.4分</span></li>
+            <li><span class="r-title">一家早餐店的九年</span><span class="r-num">9.3分</span></li>
+          </ol>
+        </div>
+        <div class="rank-panel">
+          <h3>新人榜 <span>本周</span></h3>
+          <ol>
+            <li><span class="r-title">黄牛不吃草的夜晚</span><span class="r-num">新晋</span></li>
+            <li><span class="r-title">牧场的第五十六条狗</span><span class="r-num">新晋</span></li>
+            <li><span class="r-title">手挤与机械之争</span><span class="r-num">新晋</span></li>
+            <li><span class="r-title">草料仓里的光线</span><span class="r-num">新晋</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="review-grid">
+        <article class="review">
+          <div class="r-head"><b>青草与风</b><span class="stars" aria-label="五星好评">★★★★★</span><span>12 小时前</span></div>
+          <p>第一次完整看完一集牧场纪录片，才知道挤奶前要做那么多消毒和记录。作为城市长大的观众，这种细节非常珍贵。</p>
+        </article>
+        <article class="review">
+          <div class="r-head"><b>老周慢慢走</b><span class="stars" aria-label="四星评价">★★★★☆</span><span>1 天前</span></div>
+          <p>内容和画面都不错，就是更新频率可以再稳一点。每次等更新等得有点久，希望平台多扶持些新创作者。</p>
+        </article>
+        <article class="review review-quote">
+          <div class="r-head"><b>南山牧场主</b><span class="stars" aria-label="五星好评">★★★★★</span><span>2 天前</span></div>
+          <p>"把这些我们每天做的、觉得不值一提的事拍下来，居然能让那么多人看哭。"这句话我记住了很久。</p>
+        </article>
+        <article class="review">
+          <div class="r-head"><b>一颗麦子</b><span class="stars" aria-label="五星好评">★★★★★</span><span>3 天前</span></div>
+          <p>收藏了夜巡那集，睡前当白噪音听。风声和脚步特别真实，不像制作出来的氛围音。平台的高清播放也很流畅。</p>
+        </article>
+        <article class="review">
+          <div class="r-head"><b>剪辑系阿离</b><span class="stars" aria-label="四星评价">★★★★☆</span><span>4 天前</span></div>
+          <p>从创作角度看，访谈那集的提问结构值得学。不过部分条目的字幕稍慢，希望后期能统一一下节奏。</p>
+        </article>
+        <article class="review">
+          <div class="r-head"><b>南方小厨娘</b><span class="stars" aria-label="五星好评">★★★★★</span><span>5 天前</span></div>
+          <p>看了"一杯鲜奶的六小时"，第二天就带爸妈一起看了。他们以前在牧场干过活，边看边补了很多我不知道的细节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析（S7 M15） -->
+  <section id="analysis" class="analysis" aria-labelledby="analysisTitle">
+    <div class="container analysis-grid">
+      <div class="prose">
+        <span class="eyebrow" style="margin-bottom:12px">品牌解析</span>
+        <h2 id="analysisTitle">榨干精牛：一个视频品牌如何把牧场拍成长期内容</h2>
+        <p>“榨干精牛”这个名字带着朴素的生产气息，也正好对应我们想做的事：把一个被反复提到的牧养过程，从原料、饲喂、挤奶到运输，每一环都拍透、拍细、拍到人。作为深耕农业与生活方式垂直领域的原创视频企业，榨干精牛官网并不追求短期的流量爆款，而是用持续运营的方式积累真实素材。我们清楚，社区用户愿意留下来看，靠的不是包装得漂亮的宣传片，而是可信的细节和一致的内容标准。</p>
+
+        <h3>一、为什么叫榨干精牛：名字背后的内容方法论</h3>
+        <p>在牧场的日常语境里，“精牛”指代饲养管理中投入精力最多的核心牛只，“榨干”则是一种自嘲式的劳动表达——把体力、经验和耐心都用尽。我们把这个词理解为一种内容态度：不回避重复劳动，不跳过枯燥工序，不美化现场的脏和累。第一季上线时，团队仅用两台手持机和一支环境声录音笔，把挤奶厅的消毒流程拍了整整三天。成片里没有煽情配乐，只有金属碰撞与水声，却成为当年平台完播率最高的条目之一。这种"先保证真实，再考虑好看"的顺序，后来成为品牌的内容方法论。</p>
+
+        <h3>二、原创与正版：企业级内容标准的三条底线</h3>
+        <p>作为一家持续运营的原创视频企业，我们为每一条内容设定了三条底线。第一是原创：所有纪录片均由签约创作者实地拍摄，脚本、画面与旁白归属清晰，不接受拼接素材。第二是正版：片头片尾、背景音乐、字体与图表模板均来自可商用授权库，素材来源在片尾统一标注。第三是高清：正片默认提供 1080P 与 4K 两档，移动端自动适配码率，用户也可在播放设置中手动切换。这三条底线保证了平台内容的品质，也让"值得信赖"不只是一句口号，而可以被逐帧检验。</p>
+
+        <h3>三、从社区到行业：创作者生态如何运转</h3>
+        <p>榨干精牛的内容生态并非只由官方团队完成。我们建立了分层协作机制：签约创作者负责长期系列，认证创作者负责专题投稿，社区用户负责线索提供与评论补充。每一季度，平台会举办一次主题比赛，例如 2026 年秋季的"冬牧场一天"征集，收到了 217 条投稿，最终有 9 条进入官网专题。报名、上传、投票与结果公示全部在站内完成，流程透明。对于新人，我们提供剪辑思路、标题建议与拍摄攻略等辅助工具，帮助第一次拿起相机的人完成从"想拍"到"敢发"的跨越。</p>
+
+        <h3>四、品牌成长：把影响力用在真实的地方</h3>
+        <p>随着影响力扩大，我们更加谨慎地对待每一次发布。企业动态栏目会公示内容更新、合作品牌与投稿规则的变化；FAQ 帮助中心集中解答版权、投稿、播放与账号问题；社会责任方面，平台与地方牧场合作开展纪录影像培训，帮助一线劳动者自己记录自己的工作。我们相信，一个视频品牌的价值不只在播放量，更在于它是否让真实的人被看见、被尊重。这也是榨干精牛官网持续运营的初心：用户至上，内容为根，长期陪伴。</p>
+      </div>
+
+      <aside class="aside-card">
+        <h3>平台速览</h3>
+        <ul>
+          <li><span>品牌定位</span><b>原创视频官网</b></li>
+          <li><span>核心领域</span><b>牧场 · 生活方式</b></li>
+          <li><span>内容标准</span><b>原创 · 正版 · 高清</b></li>
+          <li><span>更新节奏</span><b>每周二 / 周五</b></li>
+          <li><span>社区规模</span><b>52 万用户</b></li>
+          <li><span>签约创作者</span><b>96 位</b></li>
+          <li><span>核心理念</span><b>真实 · 温暖 · 力量</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- S7 辅助区：企业动态 + FAQ -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container two-col">
+      <div>
+        <span class="eyebrow">企业动态</span>
+        <h2 id="newsTitle" style="margin-bottom:16px">官方发布与内容更新日志</h2>
+        <ul class="news-list">
+          <li>
+            <time datetime="2026-12-01">2026-12-01</time>
+            <div>
+              <strong>《榨干精牛》第二季第 6 集上线</strong>
+              <p>冬牧场的一天系列迎来收官，同步开放第 7 集的线索征集入口。</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-11-24">2026-11-24</time>
+            <div>
+              <strong>年度创作者报名启动</strong>
+              <p>面向牧场、农业与在地文化方向创作者，报名后可在站内提交样片。</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-11-15">2026-11-15</time>
+            <div>
+              <strong>高清播放器升级</strong>
+              <p>新增 4K 手动切换与片尾素材来源标注，改善移动端播放稳定性。</p>
+            </div>
+          </li>
+          <li>
+            <time datetime="2026-11-03">2026-11-03</time>
+            <div>
+              <strong>与三家区域牧场达成内容合作</strong>
+              <p>合作内容将进入专题企划，并参与社区联合投稿计划。</p>
+            </div>
+          </li>
+        </ul>
+
+        <h3 style="margin:30px 0 14px">合作品牌与伙伴</h3>
+        <div class="partner-wall">
+          <div class="partner"><b>北岭牧场</b><span>内容共建</span></div>
+          <div class="partner"><b>青贮研究所</b><span>科普支持</span></div>
+          <div class="partner"><b>晨光冷链</b><span>拍摄协助</span></div>
+          <div class="partner"><b>在地影像社</b><span>社区伙伴</span></div>
+        </div>
+      </div>
+
+      <div id="faq">
+        <span class="eyebrow">帮助中心</span>
+        <h2 style="margin-bottom:16px">关于榨干精牛官网的常见问题</h2>
+
+        <details class="faq" open>
+          <summary>榨干精牛是什么类型的内容平台？</summary>
+          <p>榨干精牛是一家以牧场记录、农业科普与在地生活方式为核心的原创视频品牌官网，内容涵盖纪录片、人物访谈、实用教程与社区投稿，全部支持高清播放。</p>
+        </details>
+        <details class="faq">
+          <summary>观看视频需要注册账号吗？</summary>
+          <p>浏览与播放无需注册。点赞、收藏、评论与投稿需要登录社区账号，注册后可同步收藏记录。</p>
+        </details>
+        <details class="faq">
+          <summary>如何向平台投稿？</summary>
+          <p>点击页面中的"我要投稿"按钮填写内容方向与联系方式，编辑团队会在 5 个工作日内回复。通过初审的内容将进入专题企划或社区精选。</p>
+        </details>
+        <details class="faq">
+          <summary>平台视频的画质与版权情况如何？</summary>
+          <p>正片提供 1080P 与 4K 两档，可在播放器手动切换。所有内容均为原创拍摄或经授权使用，片尾统一标注素材与合作信息来源。</p>
+        </details>
+        <details class="faq">
+          <summary>可以下载视频离线观看吗？</summary>
+          <p>目前暂不提供公开下载。如有教学或公益用途需求，可通过联系邮箱提交申请，经审核后提供授权文件。</p>
+        </details>
+        <details class="faq">
+          <summary>社区评论有什么规范？</summary>
+          <p>评论鼓励具体观察与友善讨论，禁止人身攻击、广告与未经授权的转载。违规内容会被折叠，多次违规将限制评论权限。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 投稿 CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把你的牧场故事，交给榨干精牛官网</h2>
+          <p>无论是十分钟的日常短片，还是一整个季节的长线记录，我们都愿意认真看完。投稿通道全年开放，优秀作品将进入官方专题并获得创作支持。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" data-open-submit>立即投稿</button>
+          <button class="btn btn-ghost" type="button" data-copy>复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <div class="foot-brand">
+          <span class="brand-mark" aria-hidden="true">榨</span>
+          <b>榨干精牛</b>
+        </div>
+        <p>榨干精牛官方网站，专注于牧场记录与在地生活方式的原创高清视频品牌。我们以真实内容连接创作者与社区，持续运营，值得信赖。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#videos">精品视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者名录</a></li>
+          <li><a href="#analysis">品牌解析</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区服务</h4>
+        <ul>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#" data-open-submit>内容投稿</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：hello@zhaganjingniu.example</li>
+          <li>投稿咨询：submit@zhaganjingniu.example</li>
+          <li>工作时间：周一至周五 09:30–18:30</li>
+          <li>品牌地址：北岭创意园 3 号楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 榨干精牛 版权所有 · 持续运营中 · 官方网站</span>
+      <span>备案号：备案中 · 内容均为原创或经授权使用 · 正版高清</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <h3 id="submitTitle">内容投稿 · 榨干精牛</h3>
+    <p class="m-sub">简要填写你的内容方向，编辑团队将在 5 个工作日内回复。</p>
+    <form id="submitForm">
+      <label for="sfName">你的昵称</label>
+      <input id="sfName" name="name" type="text" placeholder="例如：牧场笔记小周" required>
+      <label for="sfContact">联系方式</label>
+      <input id="sfContact" name="contact" type="text" placeholder="邮箱或手机号" required>
+      <label for="sfDesc">内容方向简述</label>
+      <textarea id="sfDesc" name="desc" rows="3" placeholder="例如：北方牧场冬季饲喂记录，3 集短片，已完成 1 集" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close-modal>取消</button>
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+    <h3 id="shareTitle">分享这条内容</h3>
+    <p class="m-sub">选择渠道，或直接复制链接发送给朋友。</p>
+    <div class="share-row">
+      <button class="share-btn" type="button" data-channel="微信">微信</button>
+      <button class="share-btn" type="button" data-channel="微博">微博</button>
+      <button class="share-btn" type="button" data-channel="QQ">QQ</button>
+      <button class="share-btn" type="button" data-channel="复制链接">复制链接</button>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close-modal>关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+    <h3 id="authorModalTitle">创作者档案</h3>
+    <p class="m-sub" id="authorModalField">—</p>
+    <p id="authorModalBody" style="font-size:14px;color:var(--ink-soft)">—</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close-modal>关闭</button>
+      <button class="btn btn-primary" type="button" data-copy>复制主页链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 760){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* ---------- 搜索前端反馈 / 标签过滤 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var searchables = Array.prototype.slice.call(document.querySelectorAll('.v-item, .topic-card, .feature-main'));
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); runSearch(); });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') runSearch(true);
+  });
+  function runSearch(reset){
+    var q = searchInput.value.trim();
+    if(!q || reset){
+      searchables.forEach(function(el){ el.style.display = ''; });
+      searchFeedback.classList.remove('show');
+      searchFeedback.textContent = '';
+      return;
+    }
+    var hits = 0;
+    searchables.forEach(function(el){
+      var text = el.textContent || '';
+      var match = text.indexOf(q) !== -1;
+      el.style.display = match ? '' : 'none';
+      if(match) hits++;
+    });
+    searchFeedback.classList.add('show');
+    if(hits > 0){
+      searchFeedback.textContent = '已为你筛选出 ' + hits + ' 条与「' + q + '」相关的内容，可在页面上方浏览。';
+    }else{
+      searchFeedback.textContent = '暂未找到与「' + q + '」完全匹配的内容。试试「牧场」「夜巡」「专题」等关键词，或直接投稿告诉我们你想看什么。';
+      searchables.forEach(function(el){ el.style.display = ''; });
+    }
+  }
+
+  /* ---------- 点赞切换 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    var base = parseInt((btn.querySelector('b') || {}).textContent, 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      var num = base + (liked ? 1 : 0);
+      btn.classList.toggle('active', liked);
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<b>' + num + '</b>';
+      showToast(liked ? '已为这条内容点赞 +1' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏切换 ---------- */
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹，可随时回看' : '已从收藏夹移除');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = (window.location && window.location.href) ? window.location.href : '';
+      if(navigator.clipboard && link){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制，快去分享给同好');
+        }).catch(function(){
+          showToast('复制失败，请手动选中地址栏链接');
+        });
+      }else{
+        showToast('已生成分享提示，可手动复制页面地址');
+      }
+    });
+  });
+
+  /* ---------- 分享弹窗 ---------- */
+  var shareModal = document.getElementById('shareModal');
+  function openModal(m){ m.classList.add('show'); m.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }
+  function closeModals(){
+    document.querySelectorAll('.modal-mask.show').forEach(function(m){
+      m.classList.remove('show'); m.setAttribute('aria-hidden','true');
+    });
+    document.body.style.overflow='';
+  }
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(shareModal); });
+  });
+  shareModal.querySelectorAll('[data-channel]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var ch = b.getAttribute('data-channel');
+      if(ch === '复制链接'){
+        var link = (window.location && window.location.href) ? window.location.href : '';
+        if(navigator.clipboard && link){
+          navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制'); }).catch(function(){ showToast('复制失败，请手动复制'); });
+        }else{ showToast('请手动复制页面地址分享'); }
+      }else{
+        showToast('已打开' + ch + '分享入口提示');
+      }
+      closeModals();
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModals();
+    });
+  });
+  document.querySelectorAll('[data-close-modal]').forEach(function(btn){
+    btn.addEventListener('click', closeModals);
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var submitModal = document.getElementById('submitModal');
+  document.querySelectorAll('[data-open-submit]').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal(submitModal);
+      var f = document.getElementById('sfName');
+      if(f) setTimeout(function(){ f.focus(); }, 200);
+    });
+  });
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('sfName').value.trim();
+    if(!name){ showToast('请先填写昵称'); return; }
+    closeModals();
+    submitForm.reset();
+    showToast('投稿已收到，编辑团队将在 5 个工作日内联系你');
+  });
+
+  /* ---------- 作者档案弹窗 ---------- */
+  var authorModal = document.getElementById('authorModal');
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var parts = btn.getAttribute('data-author').split('|');
+      document.getElementById('authorModalTitle').textContent = parts[0] || '创作者档案';
+      document.getElementById('authorModalField').textContent = (parts[1] || '') + ' · 作品 ' + (parts[2] || '—') + ' · 粉丝 ' + (parts[3] || '—');
+      document.getElementById('authorModalBody').textContent = parts[4] || '';
+      openModal(authorModal);
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 数字滚动 ---------- */
+  var counted = false;
+  function runCount(){
+    if(counted) return;
+    counted = true;
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var start = null;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / 1100, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased).toLocaleString('zh-CN');
+        if(p < 1) requestAnimationFrame(step);
+        else el.textContent = target.toLocaleString('zh-CN');
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ runCount(); io.disconnect(); }
+      });
+    }, {threshold:.2});
+    var statsEl = document.querySelector('.hero-stats');
+    if(statsEl) io.observe(statsEl);
+  }else{
+    runCount();
+  }
+
+})();
+</script>
+</body>
+  </html>
